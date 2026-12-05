@@ -1,0 +1,45 @@
+* { margin: 0; padding: 0; box-sizing: border-box }
+
+html, body {
+  height: 100%;
+  background: #1c3d2a;
+  color: #e8dcc0;
+  overflow: hidden;
+  touch-action: none;
+  font-family: 'IM Fell DW Pica', Georgia, serif
+}
+
+canvas#c {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair
+}
+
+video#v { display: none }
+
+#overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  background: #1c3d2a;
+  font-style: italic;
+  font-size: 1rem;
+  letter-spacing: .1em;
+  opacity: .8;
+  transition: opacity .6s
+}
+
+#debug-c {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  width: 320px;
+  height: 180px;
+  border: 1px solid rgba(232, 220, 192, .25);
+  display: none
+}
