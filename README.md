@@ -37,4 +37,8 @@ y abrir http://localhost:8001. todo corre local: el modelo de la mano está en `
 
 ## créditos
 
-detección de manos con [mediapipe hands](https://github.com/google-ai-edge/mediapipe) (apache 2.0).
+detección de manos con [mediapipe hands](https://github.com/google-ai-edge/mediapipe) (apache 2.0). los archivos de `hands/` mantienen esa licencia.
+
+## licencia
+
+MIT — libre para usar, modificar y redistribuir con atribución.
